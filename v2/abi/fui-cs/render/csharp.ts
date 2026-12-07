@@ -229,6 +229,7 @@ export const HAND_WRITTEN_MODULES: ReadonlyMap<string, readonly string[]> = new 
     "HostReadOffscreenPixels",
     "UiRenderNodeToRgba",
   ]],
+  ["fui_host_files", ["HostGetStoredFile"]],
 ]);
 
 export function emitJsModulesProps(functions: readonly AbiFunction[], usedMethods: ReadonlySet<string>): string {
